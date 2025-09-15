@@ -1,2 +1,10 @@
 # Morse-Code-Generator
-Built a Morse code LED generator using assembly. Encoded characters via lookup tables and blinked with timed patterns.
+Implements an LED-based Morse transmitter:
+
+- Lookup tables for ASCII-to-Morse conversion.
+
+- Subroutines handle dot/dash timing.
+
+- Enforces correct inter-symbol spacing.
+
+- Demonstrates use of tables, branching, and precise delays.
